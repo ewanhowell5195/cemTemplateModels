@@ -1,1 +1,1 @@
-magick mogrify -path "E:\Programming\GitHub\wynem\src\assets\images\minecraft\renders" -background transparent -resize 120x66 -quality 95 -format webp "./*.png"
+magick mogrify -path "E:\Programming\GitHub\ewanhowell\public\assets\images\minecraft\renders" -background transparent -resize 120x66 -quality 95 -format webp "./*.png"

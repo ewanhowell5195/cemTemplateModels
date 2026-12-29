@@ -1,6 +1,6 @@
 import fs from "fs"
 
-const filePath = "E:/Programming/GitHub/wynem/src/assets/json/cem_template_models.json"
+const filePath = "E:/Programming/GitHub/ewanhowell/public/assets/json/cem_template_models.json"
 const data = JSON.parse(fs.readFileSync(filePath, "utf8"))
 
 function orderEntity(entity) {

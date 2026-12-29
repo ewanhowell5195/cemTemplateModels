@@ -2,13 +2,13 @@ import fs from "fs"
 import path from "path"
 
 const modelsData = JSON.parse(fs.readFileSync("./models.json", "utf8"))
-const templateData = JSON.parse(fs.readFileSync("E:/Programming/GitHub/wynem/src/assets/json/cem_template_models.json", "utf8"))
+const templateData = JSON.parse(fs.readFileSync("E:/Programming/GitHub/ewanhowell/public/assets/json/cem_template_models.json", "utf8"))
 
 const renderFiles = fs.readdirSync("./renders")
   .filter(file => file.endsWith(".png"))
   .map(file => path.basename(file, ".png"))
 
-const textureFiles = fs.readdirSync("E:/Programming/GitHub/wynem/src/assets/images/minecraft/entities")
+const textureFiles = fs.readdirSync("E:/Programming/GitHub/ewanhowell/public/assets/images/minecraft/entities")
   .filter(file => file.endsWith(".png"))
   .map(file => path.basename(file, ".png"))
 

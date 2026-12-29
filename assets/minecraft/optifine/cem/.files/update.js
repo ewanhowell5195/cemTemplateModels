@@ -1,7 +1,7 @@
 import fs from "fs"
 
 const generated = JSON.parse(fs.readFileSync("models.json", "utf8"))
-const masterPath = "E:/Programming/GitHub/wynem/src/assets/json/cem_template_models.json"
+const masterPath = "E:/Programming/GitHub/ewanhowell/public/assets/json/cem_template_models.json"
 const data = JSON.parse(fs.readFileSync(masterPath, "utf8"))
 
 let updated = 0
